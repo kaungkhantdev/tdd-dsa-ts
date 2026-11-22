@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# WebStorm: ignore personal settings, keep shared project config
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/dictionaries/
+.idea/httpRequests/
+
+# Build / TypeScript output
+dist/
+*.tsbuildinfo
+
+# Jest
+coverage/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
