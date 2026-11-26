@@ -1,7 +1,14 @@
-import { createDefaultEsmPreset } from "ts-jest";
+import { createDefaultPreset } from "ts-jest";   // not createDefaultEsmPreset
 
 /** @type {import("jest").Config} */
 export default {
   testEnvironment: "node",
-  ...createDefaultEsmPreset(),
+  ...createDefaultPreset({
+    tsconfig: {
+      module: "commonjs",
+      moduleResolution: "node10",
+      verbatimModuleSyntax: false,
+      esModuleInterop: true,
+    },
+  }),
 };
